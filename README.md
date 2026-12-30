@@ -90,6 +90,11 @@ Zero-dependency Instagram media downloader. No login, no API key. Published on P
 Curated 100+ high-impact open-source LLM, RAG & Agent projects.
 `LLM` `RAG` `Agents` · [![GitHub](https://img.shields.io/badge/Explore-1D4ED8?style=flat-square&logo=github&logoColor=white)](https://github.com/parthmax2/100-Best-GenAI-Projects-2025)
 
+**`07` — JobHunt · AI Job Search Assistant**
+Finds jobs, drafts outreach, tailors resumes and fills application forms with Claude Code or Codex. A person approves every message and submits every form.
+`Python` `Claude Code` `Playwright` `Telegram` · [![Website](https://img.shields.io/badge/Website-1D4ED8?style=flat-square&logo=vercel&logoColor=white)](https://jobhunt-assistant.vercel.app) [![GitHub](https://img.shields.io/badge/Code-1D4ED8?style=flat-square&logo=github&logoColor=white)](https://github.com/parthmax2/JobHunt)
+
+
 ---
 
 ## OPEN SOURCE
